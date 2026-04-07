@@ -30,7 +30,7 @@ def generate_password(length):
 
     # convert list to string
     final_password = "".join(password)
-
+    
     print("Generated Password:", final_password)
 
 
