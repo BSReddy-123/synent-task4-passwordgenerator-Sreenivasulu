@@ -1,16 +1,30 @@
-
 # Password Generator (CLI)
 
-## Description
-A Python-based password generator that creates secure and randomized passwords by combining uppercase and lowercase letters, numbers, and special characters. The program ensures strong password generation through proper validation and randomness techniques, demonstrating clean code practices and logical implementation.
+# Description
+This project is a Python-based command-line password generator that creates strong and secure passwords using a combination of uppercase letters, lowercase letters, numbers, and special characters. The application allows users to specify the desired password length and ensures randomness for enhanced security.
 
-## Features
+# Features
+- Generate secure random passwords
 - Custom password length
-- Includes uppercase, lowercase, numbers, and symbols
-- Secure random generation
+- Includes:
+  - Uppercase letters
+  - Lowercase letters
+  - Numbers
+  - Special characters
+- Input validation for user-friendly experience
 
-## How to Run
-python password_generator.py
+# Technologies Used
+- Python
+- Built-in modules: `random`, `string`
 
-## Author
+# Author
 Sreenivasulu Reddy
+
+# How to Run
+1. Ensure Python is installed on your system.
+2. Download or clone this repository.
+3. Open terminal/command prompt in the project folder.
+4. Run:
+
+```bash
+python password_generator.py
